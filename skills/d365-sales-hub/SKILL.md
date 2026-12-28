@@ -1,8 +1,8 @@
 ---
 name: d365-sales-hub
-description: "Work in Microsoft Dynamics 365 Sales Hub: pipeline and forecast reviews, week-over-week pipeline changes, account or deal briefs, lead intake and qualification, opportunity updates and closing, and setup. Use for D365 Sales or Dataverse leads, opportunities, quotes or exports; not for other CRMs or Dynamics 365 Finance, Field Service or Customer Service."
+description: "Work in Microsoft Dynamics 365 Sales Hub: pipeline and forecast reviews, week-over-week changes, data quality audits, duplicates, account or deal briefs, lead intake and qualification, opportunity updates and closing, and setup. Use for D365 Sales or Dataverse leads, opportunities, quotes or exports; not for other CRMs or Dynamics 365 Finance, Field Service or Customer Service."
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Dynamics 365 Sales Hub
@@ -51,6 +51,10 @@ Read `references/sales-data.md` before writing a query or changing a record. Che
 ### Pipeline changes over time
 
 Use when the user asks what changed, slipped, grew, shrank or dropped out between two dates. Read `references/pipeline-changes.md`, then run `scripts/pipeline_changes.py` on two dated snapshots. With only one snapshot, save it as the baseline and say so. A deal missing from the newer file is unexplained, not lost.
+
+### Data quality audit
+
+Use when the user asks about duplicates, missing fields, disabled owners, neglected deals or CRM cleanup. Read `references/data-quality.md`, then run `scripts/data_quality.py` on the files available. Report matches as possible duplicates. The audit never changes records; merging, reassigning and filling fields each need separate approval.
 
 ### Account, lead or deal brief
 

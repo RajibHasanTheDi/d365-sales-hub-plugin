@@ -6,6 +6,7 @@ A skill for sellers, sales managers and Dynamics 365 administrators.
 
 - Reviews pipeline and flags overdue, inactive or incomplete deals
 - Compares two pipeline snapshots to show what is new, slipped, resized, won, lost or missing
+- Audits data quality: possible duplicates, missing fields, disabled owners and deals without activity
 - Prepares account, lead and deal briefs
 - Checks lead lists for duplicates before import
 - Qualifies leads and closes opportunities, with your approval first
@@ -33,6 +34,7 @@ Then start a Computer task, attach a Sales Hub export and try one of the prompts
 
 - "Review this Sales Hub export and tell me which deals need attention."
 - "Compare these two pipeline exports and show me what slipped since last week."
+- "Audit these account and contact exports for duplicates and missing fields."
 - "Brief me on Contoso before my 2 PM call."
 - "Check this lead list for duplicates before I import it."
 - "Close the Fabrikam opportunity as won for $240,000."
@@ -40,7 +42,7 @@ Then start a Computer task, attach a Sales Hub export and try one of the prompts
 
 ## Privacy
 
-The package holds instructions and two local scripts. It contains no credentials and sends no data itself. Data you share or connect is handled by Perplexity and the services you connect.
+The package holds instructions and three local scripts. It contains no credentials and sends no data itself. Data you share or connect is handled by Perplexity and the services you connect.
 
 This is an independent project. It is not affiliated with or endorsed by Microsoft or Perplexity. Microsoft and Dynamics 365 are trademarks of Microsoft.
 
