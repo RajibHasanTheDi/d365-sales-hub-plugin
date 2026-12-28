@@ -1,8 +1,8 @@
 ---
 name: d365-sales-hub
-description: "Work in Microsoft Dynamics 365 Sales Hub: pipeline and forecast reviews, account or deal briefs, lead intake and qualification, opportunity updates and closing, and Sales Hub setup. Use for D365 Sales or Dataverse leads, opportunities, quotes or exports; not for other CRMs or Dynamics 365 Finance, Field Service or Customer Service."
+description: "Work in Microsoft Dynamics 365 Sales Hub: pipeline and forecast reviews, week-over-week pipeline changes, account or deal briefs, lead intake and qualification, opportunity updates and closing, and setup. Use for D365 Sales or Dataverse leads, opportunities, quotes or exports; not for other CRMs or Dynamics 365 Finance, Field Service or Customer Service."
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Dynamics 365 Sales Hub
@@ -47,6 +47,10 @@ Read `references/sales-data.md` before writing a query or changing a record. Che
 4. Report, in order: the headline, totals per currency, deals needing action (deal, owner, amount, close date, reason, next step), then data gaps.
 5. Call 30 days a default threshold, not a Microsoft rule. "Modified on" also moves when automation touches a record, so it is not proof of customer contact.
 6. Weighted pipeline is amount times probability. Do not call it the forecast; Dynamics 365 forecasts use their own configuration.
+
+### Pipeline changes over time
+
+Use when the user asks what changed, slipped, grew, shrank or dropped out between two dates. Read `references/pipeline-changes.md`, then run `scripts/pipeline_changes.py` on two dated snapshots. With only one snapshot, save it as the baseline and say so. A deal missing from the newer file is unexplained, not lost.
 
 ### Account, lead or deal brief
 
