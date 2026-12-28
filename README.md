@@ -12,9 +12,21 @@ A skill for sellers, sales managers and Dynamics 365 administrators.
 
 It works with an exported Sales Hub view. Reading or updating live records needs a Dynamics 365 or Dataverse connection, which your administrator sets up.
 
-## Install
+## Install in Perplexity
 
-In Perplexity, open **Plugins > Add custom > Import plugin from GitHub** and paste this repository's address.
+You need a Perplexity plan that includes Computer. In an organization, your administrator must allow personal plugins.
+
+1. Open **Plugins** in the sidebar.
+2. Select **Add custom > Import plugin from GitHub**.
+3. Paste this address:
+
+   ```
+   https://github.com/RajibHasanTheDi/d365-sales-hub-plugin
+   ```
+
+4. Check that **d365-sales-hub** is listed on the plugin's page.
+
+Then start a Computer task, attach a Sales Hub export and try one of the prompts below.
 
 ## Try
 
