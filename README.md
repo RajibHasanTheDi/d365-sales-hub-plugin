@@ -1,0 +1,31 @@
+# D365 Sales Hub for Perplexity Computer
+
+A skill for sellers, sales managers and Dynamics 365 administrators.
+
+## What it does
+
+- Reviews pipeline and flags overdue, inactive or incomplete deals
+- Prepares account, lead and deal briefs
+- Checks lead lists for duplicates before import
+- Qualifies leads and closes opportunities, with your approval first
+- Guides Sales Hub configuration and live-data setup
+
+It works with an exported Sales Hub view. Reading or updating live records needs a Dynamics 365 or Dataverse connection, which your administrator sets up.
+
+## Install
+
+In Perplexity, open **Plugins > Add custom > Import plugin from GitHub** and paste this repository's address.
+
+## Try
+
+- "Review this Sales Hub export and tell me which deals need attention."
+- "Brief me on Contoso before my 2 PM call."
+- "Check this lead list for duplicates before I import it."
+- "Close the Fabrikam opportunity as won for $240,000."
+- "How should I set up lead qualification in Sales Hub?"
+
+## Privacy
+
+The package holds instructions and one local script. It contains no credentials and sends no data itself. Data you share or connect is handled by Perplexity and the services you connect.
+
+This is an independent project. It is not affiliated with or endorsed by Microsoft or Perplexity. Microsoft and Dynamics 365 are trademarks of Microsoft.
