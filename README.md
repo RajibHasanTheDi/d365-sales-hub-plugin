@@ -29,3 +29,7 @@ In Perplexity, open **Plugins > Add custom > Import plugin from GitHub** and pas
 The package holds instructions and one local script. It contains no credentials and sends no data itself. Data you share or connect is handled by Perplexity and the services you connect.
 
 This is an independent project. It is not affiliated with or endorsed by Microsoft or Perplexity. Microsoft and Dynamics 365 are trademarks of Microsoft.
+
+## License
+
+[MIT](LICENSE). Copyright (c) 2026 Rajib Mazhar Hasan.

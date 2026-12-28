@@ -1,4 +1,5 @@
 {
   "name": "d365-sales-hub-plugin",
-  "description": "Review pipeline, prepare briefs, work leads and opportunities, and configure Microsoft Dynamics 365 Sales Hub."
+  "description": "Review pipeline, prepare briefs, work leads and opportunities, and configure Microsoft Dynamics 365 Sales Hub.",
+  "license": "MIT"
 }
