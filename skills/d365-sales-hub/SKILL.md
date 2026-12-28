@@ -2,7 +2,7 @@
 name: d365-sales-hub
 description: "Work in Microsoft Dynamics 365 Sales Hub: pipeline and forecast reviews, week-over-week changes, data quality audits, duplicates, quote and order checks, account or deal briefs, lead intake and qualification, opportunity updates and closing, and setup. Use for D365 Sales or Dataverse leads, opportunities, quotes or exports; not for other CRMs or Dynamics 365 Finance, Field Service or Customer Service."
 metadata:
-  version: "1.3.0"
+  version: "1.3.1"
 ---
 
 # Dynamics 365 Sales Hub
@@ -58,7 +58,7 @@ Use when the user asks about duplicates, missing fields, disabled owners, neglec
 
 ### Quote and order checks
 
-Use when the user asks about expired quotes, won deals without orders, or quote, order and deal amounts that do not match. Read `references/quote-order-checks.md`, then run `scripts/order_checks.py` on the files available. A missing order may exist in an ERP, so report it as "not found in Dynamics 365 Sales". The checks never change records.
+Use when the user asks about expired quotes, won deals without orders, or quote, order and deal amounts that do not match. Read `references/quote-order-checks.md`, then run `scripts/order_checks.py` on the files available. Ask first whether orders are kept in Finance and Operations or another ERP; that file covers both synced and separate orders. Report a missing order as "not found in Dynamics 365 Sales". The checks never change records.
 
 ### Account, lead or deal brief
 

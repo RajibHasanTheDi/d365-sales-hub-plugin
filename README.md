@@ -15,6 +15,8 @@ A skill for sellers, sales managers and Dynamics 365 administrators.
 
 It works with an exported Sales Hub view. Reading or updating live records needs a Dynamics 365 or Dataverse connection, which your administrator sets up.
 
+If your orders are kept in Dynamics 365 Finance and Operations, say so when you ask for quote and order checks. Orders that are not synced or linked to a deal can look missing in Sales.
+
 ## Install in Perplexity
 
 You need a Perplexity plan that includes Computer. In an organization, your administrator must allow personal plugins.
