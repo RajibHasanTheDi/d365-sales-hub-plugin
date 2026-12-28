@@ -15,7 +15,7 @@ A skill for sellers, sales managers and Dynamics 365 administrators.
 
 It works with an exported Sales Hub view. Reading or updating live records needs a Dynamics 365 or Dataverse connection, which your administrator sets up.
 
-If your orders are kept in Dynamics 365 Finance and Operations, say so when you ask for quote and order checks. Orders that are not synced or linked to a deal can look missing in Sales.
+If your orders are kept in Dynamics 365 Finance and Operations, say so when you ask for quote and order checks. Orders that are not synced or linked to a deal can look missing in Sales. Attach an export of the Sales order headers V2 data entity as well, and the skill checks both systems.
 
 ## Install in Perplexity
 
@@ -39,6 +39,7 @@ Then start a Computer task, attach a Sales Hub export and try one of the prompts
 - "Compare these two pipeline exports and show me what slipped since last week."
 - "Audit these account and contact exports for duplicates and missing fields."
 - "Which won deals have no order, and which quotes have expired?"
+- "Check these won deals and quotes against this Finance and Operations order export."
 - "Brief me on Contoso before my 2 PM call."
 - "Check this lead list for duplicates before I import it."
 - "Close the Fabrikam opportunity as won for $240,000."
